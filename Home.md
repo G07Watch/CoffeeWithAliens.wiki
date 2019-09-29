@@ -33,7 +33,8 @@ Welcome to the CoffeeWithAliens wiki!
  * If logged out, displays nothing in that space
  * Has a button to sign up for Coffee time which 
 
-  *logged in redirects to the user dashboard or 
+  * logged in redirects to the user dashboard or 
+
   * if not, redirects to enrollment page
  * A link to view other Coffee times
  * A note about what exactly the concept of Coffee Time is
