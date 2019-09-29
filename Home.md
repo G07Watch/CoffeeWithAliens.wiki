@@ -16,7 +16,7 @@ Welcome to the CoffeeWithAliens wiki!
  * Users fill out an application to be a host 
  * Host can schedule dates and locations for Coffee
  * Host dashboard: Ability to create teatimes and displays existing Coffee times
-### 4. Coffee Schedule Page (1 Day)
+### 4. Coffee Schedule (1 Day)
 
  * Coffee Schedule Page that shows the current month and the next months scheduled coffee times
  * All of the cities with scheduled Coffee times are displayed
@@ -24,7 +24,7 @@ Welcome to the CoffeeWithAliens wiki!
  * Clicking the Coffee time takes you to the Coffee Time Page.
  * Clicking "Join Waitlist" takes you to the Coffee Time Page.
  * Displays if you've signed up for a Coffee time. (In green Signed Up)
-### 5. Coffee Time Page (2 Day)
+### 5. Coffee Time (2 Day)
  
 * Displays the Host's Photo, a link to their Facebook profile, and host
 	bio section
