@@ -38,3 +38,12 @@ Welcome to the CoffeeWithAliens wiki!
    * if not, redirects to enrollment page
  * A link to view other Coffee times
  * A note about what exactly the concept of Coffee Time is
+### 6. Member Dashboard
+
+ * Has tabs for Quick Look, History, and Account Details and a Button to sign up for Coffee time
+ * Quick Looks displays scheduled Coffee times, if they exist, or a link to add a 
+	new one if none are scheduled
+ * History displays Coffee times you've attended in the past: Date, Location, Host, (Other Members)
+ * Account Details displays a form allowing you to edit your personal information and password,
+	as well as preference (subscribe/unsubscribe) for mass email and the ability to cancel 
+	your account
