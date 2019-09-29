@@ -47,3 +47,10 @@ Welcome to the CoffeeWithAliens wiki!
  * Account Details displays a form allowing you to edit your personal information and password,
 	as well as preference (subscribe/unsubscribe) for mass email and the ability to cancel 
 	your account
+### 7. Coffee Party Ledger (counterpart to the Coffee schedule page on host side)
+
+ * Added tab on Host Dashboard
+ * Scheduled date/time and location
+ * Members and their contact information 
+ * Ability to cancel Coffee Time
+ * Ability to preview a Coffee Schedule Page
