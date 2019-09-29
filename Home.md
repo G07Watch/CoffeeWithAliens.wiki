@@ -24,3 +24,16 @@ Welcome to the CoffeeWithAliens wiki!
  * Clicking the Coffee time takes you to the Coffee Time Page.
  * Clicking "Join Waitlist" takes you to the Coffee Time Page.
  * Displays if you've signed up for a Coffee time. (In green Signed Up)
+### 5. Coffee Time Page (1 Day)
+ 
+* Displays the Host's Photo, a link to their Facebook profile, and host
+	bio section
+ * Displays the Coffee Party Date and Time, Location and number of seats 
+ * If logged in, displays the user name and contact info
+ * If logged out, displays nothing in that space
+ * Has a button to sign up for Coffee time which 
+
+  *logged in redirects to the user dashboard or 
+  * if not, redirects to enrollment page
+ * A link to view other Coffee times
+ * A note about what exactly the concept of Coffee Time is
