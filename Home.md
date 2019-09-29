@@ -2,7 +2,7 @@ Welcome to the CoffeeWithAliens wiki!
 
 
 
-### 1. Host on Heroku
+### 1. Host on Heroku (1 Day)
 ### 2. Site traversal and authentication, Account creation, and login. (3 days)
 
  * Guests can traverse the site without sign in
@@ -24,7 +24,7 @@ Welcome to the CoffeeWithAliens wiki!
  * Clicking the Coffee time takes you to the Coffee Time Page.
  * Clicking "Join Waitlist" takes you to the Coffee Time Page.
  * Displays if you've signed up for a Coffee time. (In green Signed Up)
-### 5. Coffee Time Page (1 Day)
+### 5. Coffee Time Page (2 Day)
  
 * Displays the Host's Photo, a link to their Facebook profile, and host
 	bio section
@@ -38,7 +38,7 @@ Welcome to the CoffeeWithAliens wiki!
    * if not, redirects to enrollment page
  * A link to view other Coffee times
  * A note about what exactly the concept of Coffee Time is
-### 6. Member Dashboard
+### 6. Member Dashboard (2 Days)
 
  * Has tabs for Quick Look, History, and Account Details and a Button to sign up for Coffee time
  * Quick Looks displays scheduled Coffee times, if they exist, or a link to add a 
@@ -47,17 +47,18 @@ Welcome to the CoffeeWithAliens wiki!
  * Account Details displays a form allowing you to edit your personal information and password,
 	as well as preference (subscribe/unsubscribe) for mass email and the ability to cancel 
 	your account
-### 7. Coffee Party Ledger (counterpart to the Coffee schedule page on host side)
-
+### 7. Coffee Party Ledger (1 Day)
+ * counterpart to the Coffee schedule page on host side
  * Added tab on Host Dashboard
  * Scheduled date/time and location
  * Members and their contact information 
  * Ability to cancel Coffee Time
  * Ability to preview a Coffee Schedule Page
-### 8. Automated emails(1 Day)
+### 8. Automated emails(2 Day)
 
  * On sign up
  * Join a Coffee time
  * Cancel a Coffee time
  * When a Coffee time has been cancelled
  * When moved off the waitlist
+### 9. Production README (.5 days)
