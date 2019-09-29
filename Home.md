@@ -54,3 +54,10 @@ Welcome to the CoffeeWithAliens wiki!
  * Members and their contact information 
  * Ability to cancel Coffee Time
  * Ability to preview a Coffee Schedule Page
+### 8. Automated emails(1 Day)
+
+ * On sign up
+ * Join a Coffee time
+ * Cancel a Coffee time
+ * When a Coffee time has been cancelled
+ * When moved off the waitlist
