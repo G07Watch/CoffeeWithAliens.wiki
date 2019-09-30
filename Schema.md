@@ -42,7 +42,7 @@ column name|data type|details
 --- | --- | ---
 
 
-# wait list
+# wait lists
 
 column name|data type|details
 --- | --- | ---
