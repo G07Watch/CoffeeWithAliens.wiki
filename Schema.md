@@ -22,7 +22,7 @@ updated_at| datetime| not null
  * index on `session_token, unique: true`
  * `home_city_id` references `cities`
 
-# cities
+# `cities`
 
 column name|data type|details
 --- | --- | ---
@@ -33,7 +33,7 @@ updated_at| datetime| not null
  
 
 
-# coffee times
+# `coffee times`
 
 column name|data type|details
 --- | --- | ---
@@ -50,7 +50,7 @@ updated_at| datetime| not null
  * `host_id` references `hosts`
  * `city` references `cities`
 
-# hosts
+# `hosts`
 
 column name|data type|details
 --- | --- | ---
@@ -65,7 +65,7 @@ updated_at| datetime| not null
 
  * `user_id` references `users`
 
-# wait lists
+# `wait lists`
 
 column name|data type|details
 --- | --- | ---
@@ -77,7 +77,7 @@ updated_at| datetime| not null
 
  * `coffee_schedule_id` references `coffee schedules`
 
-# coffee schedule
+# `coffee schedules`
 
 column name|data type|details
 --- | --- | ---
