@@ -18,11 +18,16 @@ is_host| boolean| not null
 created_at| datetime| not null
 updated_at| datetime| not null
 
+ * index on `email, unique: true`
+ * index on `session_token, unique: true`
+
 # cities
 
 column name|data type|details
 --- | --- | ---
 name| string | not null, unique
+created_at| datetime| not null
+updated_at| datetime| not null
 
 
 # coffee times
@@ -36,7 +41,8 @@ location| string| not null
 date| string| not null
 start_time| integer| not null
 available_seats| integer| not null
-
+created_at| datetime| not null
+updated_at| datetime| not null
 
 # hosts
 
@@ -48,6 +54,8 @@ facebook_account|
 intro|
 story|
 topics|
+created_at| datetime| not null
+updated_at| datetime| not null
 
 # wait lists
 
@@ -56,6 +64,8 @@ column name|data type|details
 id|
 priority|
 coffee_schedule|
+created_at| datetime| not null
+updated_at| datetime| not null
 
 # coffee schedule
 
@@ -63,4 +73,6 @@ column name|data type|details
 --- | --- | ---
 id|
 user_id|
-coffee_times
+coffee_times|
+created_at| datetime| not null
+updated_at| datetime| not null
