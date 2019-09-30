@@ -17,11 +17,14 @@ subscribed| boolean
 is_host| boolean
 
 # cities
+
 column name|data type|details
 --- | --- | ---
 name| string | not null, unique
 
+
 #coffee times
+
 column name|data type|details
 --- | --- | ---
 id|
@@ -32,12 +35,18 @@ date|
 start_time|
 available_seats|
 
+
+hosts
 column name|data type|details
 --- | --- | ---
 
+
+wait list
 column name|data type|details
 --- | --- | ---
 
+
+coffee schedule
 column name|data type|details
 --- | --- | ---
 
