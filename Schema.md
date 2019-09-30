@@ -16,11 +16,21 @@ home_city| string
 subscribed| boolean
 is_host| boolean
 
+# cities
 column name|data type|details
 --- | --- | ---
+name| string | not null, unique
 
+#coffee times
 column name|data type|details
 --- | --- | ---
+id|
+host_id|
+city|
+location|
+date|
+start_time|
+available_seats|
 
 column name|data type|details
 --- | --- | ---
