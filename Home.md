@@ -1,2 +1,7 @@
-Welcome to the CoffeeWithAliens wiki!
+Welcome to the Coffee With Aliens wiki!
 
+
+# Coffee With Aliens Design Documents
+[Coffee With Aliens Live](https://github.com/G07Watch/CoffeeWithAliens/wiki/Home)
+
+[MVP List](https://github.com/G07Watch/CoffeeWithAliens/wiki/MVP-List)
