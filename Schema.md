@@ -23,7 +23,7 @@ column name|data type|details
 name| string | not null, unique
 
 
-#coffee times
+# coffee times
 
 column name|data type|details
 --- | --- | ---
@@ -36,19 +36,19 @@ start_time|
 available_seats|
 
 
-#hosts
+# hosts
 
 column name|data type|details
 --- | --- | ---
 
 
-#wait list
+# wait list
 
 column name|data type|details
 --- | --- | ---
 
 
-#coffee schedule
+# coffee schedule
 
 column name|data type|details
 --- | --- | ---
