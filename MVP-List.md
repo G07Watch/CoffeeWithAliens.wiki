@@ -22,8 +22,8 @@
  * All of the cities with scheduled Coffee times are displayed
  * Under each city's scheduled Coffee times: the date, host name and picture, and the number of available seats are displayed.
  * Clicking the Coffee time takes you to the Coffee Time Page.
- * Clicking "Join Waitlist" takes you to the Coffee Time Page.
- * Displays if you've signed up for a Coffee time. (In green Signed Up)
+ * Clicking "Join Wait list" takes you to the Coffee Time Page.
+ * Displays if you've signed up for a Coffee time. 
 ### 5. Coffee Time (2 Day)
  
 * Displays the Host's Photo, a link to their Facebook profile, and host
@@ -47,14 +47,14 @@
  * Account Details displays a form allowing you to edit your personal information and password,
 	as well as preference (subscribe/unsubscribe) for mass email and the ability to cancel 
 	your account
-### 7. Coffee Party Ledger (1 Day)
+### 7. Coffee Party Ledger (2 Days)
  * counterpart to the Coffee schedule page on host side
  * Added tab on Host Dashboard
  * Scheduled date/time and location
  * Members and their contact information 
  * Ability to cancel Coffee Time
  * Ability to preview a Coffee Schedule Page
-### 8. Automated emails(2 Day)
+### 8. Automated Emails(1 Day)
 
  * On sign up
  * Join a Coffee time
