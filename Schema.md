@@ -1,2 +1,2 @@
 # Database Schema
-# ****users
+# users
