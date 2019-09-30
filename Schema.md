@@ -12,7 +12,7 @@ password_digest| string| not null
 first_name| string| not null
 last_name| string| not null
 phone_number| integer| not null
-home_city_id| string| not null
+home_city_id| string| not null, foreign key
 subscribed| boolean| not null
 is_host| boolean| not null
 created_at| datetime| not null
@@ -20,14 +20,17 @@ updated_at| datetime| not null
 
  * index on `email, unique: true`
  * index on `session_token, unique: true`
+ * `home_city_id` references `cities`
 
 # cities
 
 column name|data type|details
 --- | --- | ---
+id| integer| not null, primary key
 name| string | not null, unique
 created_at| datetime| not null
 updated_at| datetime| not null
+ 
 
 
 # coffee times
