@@ -37,16 +37,19 @@ available_seats|
 
 
 #hosts
+
 column name|data type|details
 --- | --- | ---
 
 
 #wait list
+
 column name|data type|details
 --- | --- | ---
 
 
 #coffee schedule
+
 column name|data type|details
 --- | --- | ---
 
