@@ -5,3 +5,4 @@ Welcome to the Coffee With Aliens wiki!
 [Coffee With Aliens Live](https://github.com/G07Watch/CoffeeWithAliens/wiki/Home)
 
  * [MVP List](https://github.com/G07Watch/CoffeeWithAliens/wiki/MVP-List)
+ * [Schema](https://github.com/G07Watch/CoffeeWithAliens/wiki/Schema)
