@@ -4,19 +4,19 @@
 
 column name|data type|details
 --- | --- | ---
-id| integer| not null, primary key
-nickname| string| not null
-email| string| not null, indexed, unique
-session_token| string| not null, indexed, unique
-password_digest| string| not null
-first_name| string| not null
-last_name| string| not null
-phone_number| integer| not null
-home_city_id| string| not null, foreign key
-subscribed| boolean| not null
-is_host| boolean| not null
-created_at| datetime| not null
-updated_at| datetime| not null
+`id`| integer| not null, primary key
+`nickname`| string| not null
+`email`| string| not null, indexed, unique
+`session_token`| string| not null, indexed, unique
+`password_digest`| string| not null
+`first_name`| string| not null
+`last_name`| string| not null
+`phone_number`| integer| not null
+`home_city_id`| string| not null, foreign key
+`subscribed`| boolean| not null
+`is_host`| boolean| not null
+`created_at`| datetime| not null
+`updated_at`| datetime| not null
 
  * index on `email, unique: true`
  * index on `session_token, unique: true`
@@ -26,10 +26,10 @@ updated_at| datetime| not null
 
 column name|data type|details
 --- | --- | ---
-id| integer| not null, primary key
-name| string | not null, unique
-created_at| datetime| not null
-updated_at| datetime| not null
+`id`| integer| not null, primary key
+`name`| string | not null, unique
+`created_at`| datetime| not null
+`updated_at`| datetime| not null
  
 
 
@@ -37,15 +37,15 @@ updated_at| datetime| not null
 
 column name|data type|details
 --- | --- | ---
-id| integer| not null, primary key
-host_id| integer| not null, foreign key
-city| integer| not null, foreign key
-location| string| not null
-date| string| not null
-start_time| integer| not null
-available_seats| integer| not null
-created_at| datetime| not null
-updated_at| datetime| not null
+`id`| integer| not null, primary key
+`host_id`| integer| not null, foreign key
+`city`| integer| not null, foreign key
+`location`| string| not null
+`date`| string| not null
+`start_time`| integer| not null
+`available_seats`| integer| not null
+`created_at`| datetime| not null
+`updated_at`| datetime| not null
 
  * `host_id` references `hosts`
  * `city` references `cities`
@@ -54,14 +54,14 @@ updated_at| datetime| not null
 
 column name|data type|details
 --- | --- | ---
-id| integer| not null, primary key
-user_id| integer| not null, foreign key
-facebook_account| string| unique
-intro| text| not null
-story| text| not null
-topics| text| not null
-created_at| datetime| not null
-updated_at| datetime| not null
+`id`| integer| not null, primary key
+`user_id`| integer| not null, foreign key
+`facebook_account`| string| unique
+`intro`| text| not null
+`story`| text| not null
+`topics`| text| not null
+`created_at`| datetime| not null
+`updated_at`| datetime| not null
 
  * `user_id` references `users`
 
@@ -69,11 +69,11 @@ updated_at| datetime| not null
 
 column name|data type|details
 --- | --- | ---
-id| integer| not null, primary key
-priority| integer| not null
-coffee_schedule_id| integer| not null, foreign key
-created_at| datetime| not null
-updated_at| datetime| not null
+`id`| integer| not null, primary key
+`priority`| integer| not null
+`coffee_schedule_id`| integer| not null, foreign key
+`created_at`| datetime| not null
+`updated_at`| datetime| not null
 
  * `coffee_schedule_id` references `coffee schedules`
 
@@ -81,11 +81,11 @@ updated_at| datetime| not null
 
 column name|data type|details
 --- | --- | ---
-id| integer| not null, primary key
-user_id| integer| not null, foreign key
-coffee_time_id| integer| not null, foreign key
-created_at| datetime| not null
-updated_at| datetime| not null
+`id`| integer| not null, primary key
+`user_id`| integer| not null, foreign key
+`coffee_time_id`| integer| not null, foreign key
+`created_at`| datetime| not null
+`updated_at`| datetime| not null
 
  * `user_id` references `users`
  * `coffee_time_id` references `coffee times`
