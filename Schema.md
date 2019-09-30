@@ -47,35 +47,45 @@ available_seats| integer| not null
 created_at| datetime| not null
 updated_at| datetime| not null
 
+ * `host_id` references `hosts`
+ * `city` references `cities`
+
 # hosts
 
 column name|data type|details
 --- | --- | ---
-id|
-user_id|
-facebook_account|
-intro|
-story|
-topics|
+id| integer| not null, primary key
+user_id| integer| not null, foreign key
+facebook_account| string| unique
+intro| text| not null
+story| text| not null
+topics| text| not null
 created_at| datetime| not null
 updated_at| datetime| not null
+
+ * `user_id` references `users`
 
 # wait lists
 
 column name|data type|details
 --- | --- | ---
-id|
-priority|
-coffee_schedule|
+id| integer| not null, primary key
+priority| integer| not null
+coffee_schedule_id| integer| not null, foreign key
 created_at| datetime| not null
 updated_at| datetime| not null
+
+ * `coffee_schedule_id` references `coffee schedules`
 
 # coffee schedule
 
 column name|data type|details
 --- | --- | ---
-id|
-user_id|
-coffee_times|
+id| integer| not null, primary key
+user_id| integer| not null, foreign key
+coffee_time_id| integer| not null, foreign key
 created_at| datetime| not null
 updated_at| datetime| not null
+
+ * `user_id` references `users`
+ * `coffee_time_id` references `coffee times`
