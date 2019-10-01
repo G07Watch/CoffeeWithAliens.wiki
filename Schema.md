@@ -13,8 +13,8 @@ column name|data type|details
 `last_name`| string| not null
 `phone_number`| integer| not null
 `home_city_id`| string| not null, foreign key
-`subscribed`| boolean| not null
-`is_host`| boolean| not null
+`subscribed`| boolean| default: false
+`is_host`| boolean| default: false
 `created_at`| datetime| not null
 `updated_at`| datetime| not null
 
