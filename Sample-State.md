@@ -26,7 +26,7 @@
 	4: {
 	  id: 4,
 	  user_id: 15,
-	  facebook_account: Thor@facebook 
+	  facebook_account: "Thor@facebook"
 	  intro:  "Some intro stuff!"
 	  story:  "A riveting story!"
 	  topics: "Topics I'd like to discuss!"
@@ -34,7 +34,7 @@
 	5: {
 	  id: 5,
 	  user_id: 20,
-	  facebook_account: InvaderZim@facebook
+	  facebook_account: "InvaderZim@facebook"
 	  intro:  "Some intro stuff!"
 	  story:  "A riveting story!"
 	  topics: "Topics I'd like to discuss!"
@@ -42,7 +42,7 @@
    cities:{
 	12: {
 	   id: 12
-	   name: Solar
+	   name: "Solar"
 	    },
 
   errors: {}
