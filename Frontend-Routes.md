@@ -6,6 +6,7 @@ Components nested as follows:
    * App
 
      * Nav-List
+     * HashRouter
      * Footer
 
 Routes to render components between the `Header` and `Footer`.
