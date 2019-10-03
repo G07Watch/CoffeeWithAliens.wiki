@@ -3,9 +3,9 @@ Components nested as follows:
 
  * Root
 
-  * App
+   * App
 
-   * Nav-List
-   * Footer
+     * Nav-List
+     * Footer
 
 Routes to render components between the `Header` and `Footer`.
