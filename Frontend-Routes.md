@@ -1,4 +1,4 @@
-### Frontend Routes
+## Frontend Routes
 Components nested as follows:
 
  * `Root`
