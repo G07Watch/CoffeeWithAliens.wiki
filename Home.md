@@ -7,4 +7,5 @@ Welcome to the Coffee With Aliens wiki!
  * [MVP List](https://github.com/G07Watch/CoffeeWithAliens/wiki/MVP-List)
  * [Schema](https://github.com/G07Watch/CoffeeWithAliens/wiki/Schema)
  * [Sample State](https://github.com/G07Watch/CoffeeWithAliens/wiki/Sample-State)
- * [Frontend](https://github.com/G07Watch/CoffeeWithAliens/wiki/Frontend-Routes)
+ * [Frontend Routes](https://github.com/G07Watch/CoffeeWithAliens/wiki/Frontend-Routes)
+ * [Backend Routes](https://github.com/G07Watch/CoffeeWithAliens/wiki/Backend-Routes)
