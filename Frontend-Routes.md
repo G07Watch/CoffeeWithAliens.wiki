@@ -1,12 +1,50 @@
 ### Frontend Routes
 Components nested as follows:
 
- * Root
+ * `Root`
 
-   * App
+   * `App`
 
-     * Nav-List
-     * HashRouter
-     * Footer
+     * `Nav-List`
+     * `HashRouter`
+      
+       *(Main Div)
+     * `Footer`
 
 Routes to render components between the `Header` and `Footer`.
+
+ * `/`
+
+    * `StaticIndex`
+
+  * `/signup`
+
+     * `SignUpForm`
+
+  * `/signin`
+
+     * `SignInForm`
+
+  * `/coffee_times`
+
+     * `CoffeeTimeIndex`
+
+   * `/coffee_times/:city`
+
+      * `CoffeTimeIndex`
+
+   * `/coffee_times/:coffee_id`
+
+      * `CoffeeTimeShow`
+
+    * `/profile`
+
+       * `UserDashboard`
+
+    * `/profile/history`
+
+       * `UserDashboardHistory`
+	
+     * `/users/edit`
+
+       * `UserEditForm`
