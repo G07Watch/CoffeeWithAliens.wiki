@@ -2,7 +2,7 @@
 Components nested as follows:
 
  * Root
-  *App
+  * App
    * Nav-List
    * Footer
 
