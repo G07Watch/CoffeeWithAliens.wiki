@@ -37,14 +37,14 @@ Routes to render components between the `Header` and `Footer`.
 
       * `CoffeeTimeShow`
 
-    * `/profile`
+   * `/profile`
 
-       * `UserDashboard`
+     * `UserDashboard`
 
-    * `/profile/history`
+   * `/profile/history`
 
-       * `UserDashboardHistory`
+     * `UserDashboardHistory`
 	
-     * `/users/edit`
+   * `/users/edit`
 
-       * `UserEditForm`
+     * `UserEditForm`
