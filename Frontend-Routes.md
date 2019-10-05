@@ -31,7 +31,11 @@ Routes to render components between the `Header` and `Footer`.
 
    * `/coffee_times/:city`
 
-      * `CoffeTimeIndex`
+      * `CoffeTimeIndex CityItem render route `
+
+        * `/coffee_times/:city/:coffee_id`
+
+          * `CoffeeTimeIndex City CoffeeTimeShow subroute`
 
    * `/coffee_times/:coffee_id`
 
