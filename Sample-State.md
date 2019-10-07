@@ -46,8 +46,22 @@
 	    },
 
   errors: {}
-  session: { currentUserId: 16 }
-	
-  
+  session: { currentUserId: 16 
+         16: {
+             id: 16
+             name: "Garvin"
+             user_coffee_times:{ 
+                   1:{
+	               id: 1,
+	               host_id: 4,
+	               city_id: 12,
+	               location: "Titan",
+	               date: "Wednesday October 16",
+	               start_time: "18:30"
+	               available_seats: 2,
+	             }
+           }
+         }
+        }  
   },
 }
