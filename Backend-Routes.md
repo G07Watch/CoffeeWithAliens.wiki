@@ -28,6 +28,7 @@
 ### `hosts`
 
  * `GET /api/hosts/` -return hosts
+ * `POST /api/hosts/` -create a new host
  * `GET /api/hosts/:host_id` -return host
  * `PATCH /api/hosts/:host_id` -edit host
  * `DELETE /api/hosts/:host_id` -remove user
