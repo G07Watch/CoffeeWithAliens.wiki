@@ -22,7 +22,7 @@ column name|data type|details
  * index on `session_token, unique: true`
  * `home_city_id` references `cities`
 
-# `cities`
+# `star systems`
 
 column name|data type|details
 --- | --- | ---
