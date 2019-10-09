@@ -12,7 +12,7 @@ column name|data type|details
 `first_name`| string| not null
 `last_name`| string| not null
 `phone_number`| integer| not null
-`home_city_id`| string| not null, foreign key
+`star_system_id`| string| not null, foreign key
 `subscribed`| boolean| default: false
 `is_host`| boolean| default: false
 `created_at`| datetime| not null
@@ -20,7 +20,7 @@ column name|data type|details
 
  * index on `email, unique: true`
  * index on `session_token, unique: true`
- * `home_city_id` references `cities`
+ * `star_system_id` references `star_systems`
 
 # `star systems`
 
@@ -39,7 +39,7 @@ column name|data type|details
 --- | --- | ---
 `id`| integer| not null, primary key
 `host_id`| integer| not null, foreign key
-`city`| integer| not null, foreign key
+`star_system`| integer| not null, foreign key
 `location`| string| not null
 `date`| string| not null
 `start_time`| integer| not null
@@ -48,7 +48,7 @@ column name|data type|details
 `updated_at`| datetime| not null
 
  * `host_id` references `hosts`
- * `city` references `cities`
+ * `star_system` references `star_systems`
 
 # `hosts`
 
