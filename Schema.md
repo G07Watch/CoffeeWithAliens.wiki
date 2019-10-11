@@ -41,7 +41,7 @@ column name|data type|details
 `host_id`| integer| not null, foreign key
 `star_system`| integer| not null, foreign key
 `location`| string| not null
-`date`| string| not null
+`date`| datetime| not null
 `start_time`| integer| not null
 `available_seats`| integer| not null
 `created_at`| datetime| not null
